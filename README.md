@@ -724,6 +724,3 @@ For issues, questions, or contributions, please refer to the project repository 
 ![Uvicorn](https://img.shields.io/badge/Uvicorn-ASGI-499848?logo=uvicorn)
 
 ---
-
-**Version:** 1.0.0  
-**Last Updated:** December 2025
